@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Button Examples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="mainBody">
+    <div class="container">
+        <h1>🎯 Interactive Button Playground</h1>
+        <p>Click any button to see what happens! All examples combined in one page.</p>
+
+        <!-- Section 1: Basic Alert Buttons -->
+        <h2>1. Basic Alert Buttons</h2>
+        <div class="button-grid">
+            <button onclick="showSimpleAlert()">Simple Alert</button>
+            <button class="secondary" onclick="showCustomAlert()">Custom Alert</button>
+            <button class="warning" onclick="showConfirmDialog()">Confirm Dialog</button>
+        </div>
+
+        <!-- Section 2: Text Manipulation -->
+        <h2>2. Text Manipulation</h2>
+        <button onclick="changeText()">Change Text Below</button>
+        <button class="secondary" onclick="resetText()">Reset Text</button>
+        <div class="output-box" id="textDisplay">
+            This text will change when you click the buttons above!
+        </div>
+
+        <!-- Section 3: Counter -->
+        <h2>3. Interactive Counter</h2>
+        <div class="button-grid">
+            <button onclick="incrementCounter()">➕ Increment</button>
+            <button class="secondary" onclick="decrementCounter()">➖ Decrement</button>
+            <button class="warning" onclick="resetCounter()">🔄 Reset</button>
+        </div>
+        <div class="counter-box" id="counter">0</div>
+
+        <!-- Section 4: Toggle Features -->
+        <h2>4. Toggle Features</h2>
+        <div class="button-grid">
+            <button onclick="toggleDarkMode()">🌓 Toggle Dark Mode</button>
+            <button class="secondary" onclick="toggleVisibility()">👁️ Toggle Hidden Content</button>
+            <button class="warning" onclick="toggleColors()">🌈 Random Background</button>
+        </div>
+        
+        <div id="hiddenContent" style="display: none; margin-top: 20px; padding: 20px; background-color: #ffd700; border-radius: 5px;">
+            ✨ Surprise! This content was hidden! ✨
+        </div>
+
+        <!-- Section 5: Dynamic List (To-Do) -->
+        <h2>5. Dynamic To-Do List</h2>
+        <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+            <input type="text" id="todoInput" placeholder="Enter a new task...">
+            <button onclick="addTodo()">Add Task</button>
+            <button class="warning" onclick="clearAllTodos()">Clear All</button>
+        </div>
+        <div id="todoList" class="output-box">
+            <!-- Tasks will appear here -->
+        </div>
+
+        <!-- Section 6: Navigation & External -->
+        <h2>6. Navigation & External Actions</h2>
+        <div class="button-grid">
+            <button onclick="goToGoogle()">🌐 Go to Google</button>
+            <button class="secondary" onclick="showCurrentTime()">🕐 Show Current Time</button>
+            <button class="warning" onclick="showRandomQuote()">💭 Random Quote</button>
+        </div>
+        <div class="output-box" id="quoteDisplay">
+            Click the Random Quote button for inspiration!
+        </div>
+
+        <!-- Section 7: Event Listener Example -->
+        <h2>7. Event Listener Button</h2>
+        <button id="eventListenerBtn">Click Me (Event Listener)</button>
+        <p id="eventListenerOutput">Click count: 0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
